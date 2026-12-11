@@ -1,2 +1,4 @@
 # Gizli-Sikayet-Dedektoru
 Bu projede SGDClassifier ve DecisionTreeClassifier ile müşteri şikayet dedektörü geliştirdim.
+Geliştirmiş olduğum bu projede DecisionTreeClassifier algoritmasıyla beraber ColumnTransformer mimarisini kullanarak hibrit model geliştirdim. Modelimin amacı yıldız sayılarına göre gizli şikayetleri yakalamaktır. Bu kapsamda Girayhan Çakıroğlu tarafından geliştirilen turkish E-Commerce Review verisetiyle eğitmiş olduğum modelimi Seda Yazıcı tarafından yapılan Trendyol Urun Yorumları Duygu Analizi verisetiyle test ettim. Modelimin performans sonuçları şu şekildedir:
+Macro F1 başarı metriğine göre 3 katlı çapraz doğrulamada 0.48, test verisinin %20 sinde ise 0.56 başarım gerçekleştirmiştir. Bu da bize ikisi arasında 0.08 lik bir fark oluştuğunu ve accuracy değerleri 0.86'dan 0.85'e düşmüş olup %47.1'lik artış sağladığı ortaya çıkmıştır.
